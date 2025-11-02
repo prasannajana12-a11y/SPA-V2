@@ -1,0 +1,5 @@
+{
+  "name": "Emoji SPA",
+  "description": "A simple and visually appealing single-page application where users can click on emotions to make them disappear, with an option to reset.",
+  "requestFramePermissions": []
+}
